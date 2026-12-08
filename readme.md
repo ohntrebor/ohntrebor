@@ -14,7 +14,7 @@
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
 │  miner        robert.anjos                                   │
-│  role         full stack engineer @ bemobi                   │
+│  role         full stack engineer                   │
 │  stack        c# / .net · python · typescript · react        │
 │  focus        microservices · ai · automation                │
 │                                                              │
